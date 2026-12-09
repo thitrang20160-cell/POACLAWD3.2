@@ -47,3 +47,11 @@
 npm install
 npm run dev
 ```
+
+## License / 开源与商业双协议
+
+Copyright (c) 2026 **中山万木生光人工智能科技有限公司** (Zhongshan Wanmu Shengguang AI Technology Co., Ltd.).
+
+本项目采用 **AGPL-3.0-only + 商业授权（Commercial License）** 双协议发布：
+- **开源协议**：遵循 [`AGPL-3.0-only`](LICENSE)（如需将本项目或修改版本用于网络服务 / SaaS，须遵守 AGPL-3.0-only 第 13 条源码披露义务）。
+- **商业授权**：如需闭源集成、私有 SaaS 托管、OEM/白标分发或企业级 SLA，请查看 [`LICENSE-COMMERCIAL.md`](LICENSE-COMMERCIAL.md)，并通过官网 https://zeyuan-xinyi.com/ 或邮箱 `18025672068@163.com` 联系获取商业授权。
